@@ -1,0 +1,6 @@
+{
+  "name": "Test Coverage Analyzer",
+  "description": "An AI-powered tool to identify missing test cases from existing ones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
